@@ -1,6 +1,6 @@
 ---
 title: 给笔记本电脑配置 Fedora
-description: 最后还是回到了 WSL
+description: 最后还是回到 WSL
 date: 2025-04-11
 tags: [Tips]
 ---
